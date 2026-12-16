@@ -2,6 +2,12 @@
 
 An encrypted peer-to-peer messenger for two ESP32-S3 boards with Wio-SX1262 radios. Each board serves a local web interface for text, photos and files, with radio diagnostics and link tests. Chat works without internet access.
 
+[![A sample conversation between two LoRa stations in the local web interface](docs/previews/esp-lora-chat.webp)](docs/previews/esp-lora-chat.webp)
+
+_Web interface with a simulated conversation. Each station serves the chat locally._
+
+[Browse the full project catalog](https://github.com/Jirkas-prog/Jirkas-prog/blob/main/catalog.md)
+
 ## English and Czech
 
 Select **EN** or **CZ** in the header. The choice is remembered in this browser. A first visit follows a Czech browser preference and otherwise uses English. Switching remains available when browser storage is disabled.
