@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "apps": [
+    {
+      "id": "esp-lora-chat",
+      "name": "ESP LoRa Chat",
+      "category": "esp32",
+      "description": "Dvě rádiové stanice posílají zprávy a soubory bez internetu.",
+      "version": "1.6.1",
+      "kind": "link",
+      "repository": "https://github.com/Jirkas-prog/esp-lora-chat",
+      "installUrl": "https://github.com/Jirkas-prog/esp-lora-chat#build-and-configuration",
+      "iconUrl": "https://raw.githubusercontent.com/Jirkas-prog/esp-lora-chat/main/store/esp-lora-chat/icon.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/Jirkas-prog/esp-lora-chat/main/store/esp-lora-chat/preview.jpg"
+    }
+  ]
+}

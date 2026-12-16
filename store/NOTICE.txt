@@ -1,0 +1,4 @@
+esp-lora-chat/preview.jpg — Rozhraní s ukázkovými daty.
+https://github.com/Jirkas-prog/Jirkas-prog/blob/main/assets/esp-lora-chat.webp
+
+esp-lora-chat/icon.png — ESP32 symbol from https://github.com/Jirkas-prog/Jirkas-prog/blob/main/assets/esp.svg
