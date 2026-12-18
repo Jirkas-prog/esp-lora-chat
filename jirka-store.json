@@ -4,8 +4,10 @@
     {
       "id": "esp-lora-chat",
       "name": "ESP LoRa Chat",
+      "nameEn": "ESP LoRa Chat",
       "category": "esp32",
       "description": "Dvě rádiové stanice posílají zprávy a soubory bez internetu.",
+      "descriptionEn": "Exchange messages and files between two LoRa radio nodes without an internet connection.",
       "version": "1.6.1",
       "kind": "link",
       "repository": "https://github.com/Jirkas-prog/esp-lora-chat",
